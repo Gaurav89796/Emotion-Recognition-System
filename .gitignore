@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Trained models (large binary files)
+models/*.pkl
+
+# Raw data (too large for GitHub; download via data_loader.py)
+data/raw/
+data/processed/
+
+# Results / plots (auto-generated)
+results/*.png
+results/*.json
+
+# Secrets
+.env
+secrets.yaml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# pytest cache
+.pytest_cache/

@@ -1,0 +1,58 @@
+paths:
+  data_raw: data/raw/
+  data_processed: data/processed/
+  models: models/
+  results: results/
+
+datasets:
+  heart:
+    filename: heart.csv
+    target: target
+    test_size: 0.2
+    random_state: 42
+  diabetes:
+    filename: diabetes.csv
+    target: Outcome
+    test_size: 0.2
+    random_state: 42
+  breast_cancer:
+    filename: breast_cancer.csv
+    target: diagnosis
+    test_size: 0.2
+    random_state: 42
+
+models:
+  logistic_regression:
+    C: 1.0
+    max_iter: 1000
+    solver: lbfgs
+    random_state: 42
+
+  svm:
+    C: 1.0
+    kernel: rbf
+    gamma: scale
+    probability: true
+    random_state: 42
+
+  random_forest:
+    n_estimators: 200
+    max_depth: null
+    min_samples_split: 2
+    min_samples_leaf: 1
+    random_state: 42
+
+  xgboost:
+    n_estimators: 200
+    learning_rate: 0.1
+    max_depth: 6
+    subsample: 0.8
+    colsample_bytree: 0.8
+    random_state: 42
+    use_label_encoder: false
+    eval_metric: logloss
+
+preprocessing:
+  scale_features: true
+  handle_missing: median
+  encode_categorical: true
